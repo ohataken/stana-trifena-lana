@@ -2,8 +2,15 @@ solid danica
   facet normal 0 0 -1
     outer loop
       vertex 0 0 0
-      vertex 29.564145 12.24587 0
+      vertex 29.811964 11 0
       vertex 32 0 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 0 0 0
+      vertex 29.564145 12.24587 0
+      vertex 29.811964 11 0
     endloop
   endfacet
   facet normal 0 0 -1
@@ -51,20 +58,34 @@ solid danica
   facet normal 0 0 -1
     outer loop
       vertex 0 0 0
-      vertex -32 0 0
+      vertex -29.811964 11 0
       vertex -29.564145 12.24587 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 0 0 0
-      vertex -29.564145 -12.24587 0
+      vertex -32 0 0
+      vertex -29.811964 11 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 0 0 0
+      vertex -29.811964 -11 0
       vertex -32 0 0
     endloop
   endfacet
   facet normal 0 0 -1
     outer loop
       vertex 0 0 0
+      vertex -29.564145 -12.24587 0
+      vertex -29.811964 -11 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 0 0 0
       vertex -22.627417 -22.627417 0
       vertex -29.564145 -12.24587 0
     endloop
@@ -107,22 +128,43 @@ solid danica
   facet normal 0 0 -1
     outer loop
       vertex 0 0 0
-      vertex 32 0 0
+      vertex 29.811964 -11 0
       vertex 29.564145 -12.24587 0
     endloop
   endfacet
-  facet normal 0.980785 0.19509 0
+  facet normal 0 0 -1
     outer loop
+      vertex 0 0 0
       vertex 32 0 0
-      vertex 29.564145 12.24587 0
-      vertex 29.564145 12.24587 18
+      vertex 29.811964 -11 0
     endloop
   endfacet
   facet normal 0.980785 0.19509 0
     outer loop
       vertex 32 0 0
-      vertex 29.564145 12.24587 18
+      vertex 29.811964 11 0
+      vertex 29.811964 11 18
+    endloop
+  endfacet
+  facet normal 0.980785 0.19509 0
+    outer loop
+      vertex 32 0 0
+      vertex 29.811964 11 18
       vertex 32 0 18
+    endloop
+  endfacet
+  facet normal 0.980785 0.19509 0
+    outer loop
+      vertex 29.811964 11 0
+      vertex 29.564145 12.24587 0
+      vertex 29.564145 12.24587 18
+    endloop
+  endfacet
+  facet normal 0.980785 0.19509 0
+    outer loop
+      vertex 29.811964 11 0
+      vertex 29.564145 12.24587 18
+      vertex 29.811964 11 18
     endloop
   endfacet
   facet normal 0.83147 0.55557 0
@@ -212,29 +254,57 @@ solid danica
   facet normal -0.980785 0.19509 0
     outer loop
       vertex -29.564145 12.24587 0
+      vertex -29.811964 11 0
+      vertex -29.811964 11 18
+    endloop
+  endfacet
+  facet normal -0.980785 0.19509 0
+    outer loop
+      vertex -29.564145 12.24587 0
+      vertex -29.811964 11 18
+      vertex -29.564145 12.24587 18
+    endloop
+  endfacet
+  facet normal -0.980785 0.19509 0
+    outer loop
+      vertex -29.811964 11 0
       vertex -32 0 0
       vertex -32 0 18
     endloop
   endfacet
   facet normal -0.980785 0.19509 0
     outer loop
-      vertex -29.564145 12.24587 0
+      vertex -29.811964 11 0
       vertex -32 0 18
-      vertex -29.564145 12.24587 18
+      vertex -29.811964 11 18
     endloop
   endfacet
   facet normal -0.980785 -0.19509 0
     outer loop
       vertex -32 0 0
+      vertex -29.811964 -11 0
+      vertex -29.811964 -11 18
+    endloop
+  endfacet
+  facet normal -0.980785 -0.19509 0
+    outer loop
+      vertex -32 0 0
+      vertex -29.811964 -11 18
+      vertex -32 0 18
+    endloop
+  endfacet
+  facet normal -0.980785 -0.19509 0
+    outer loop
+      vertex -29.811964 -11 0
       vertex -29.564145 -12.24587 0
       vertex -29.564145 -12.24587 18
     endloop
   endfacet
   facet normal -0.980785 -0.19509 0
     outer loop
-      vertex -32 0 0
+      vertex -29.811964 -11 0
       vertex -29.564145 -12.24587 18
-      vertex -32 0 18
+      vertex -29.811964 -11 18
     endloop
   endfacet
   facet normal -0.83147 -0.55557 0
@@ -324,41 +394,97 @@ solid danica
   facet normal 0.980785 -0.19509 0
     outer loop
       vertex 29.564145 -12.24587 0
+      vertex 29.811964 -11 0
+      vertex 29.811964 -11 18
+    endloop
+  endfacet
+  facet normal 0.980785 -0.19509 0
+    outer loop
+      vertex 29.564145 -12.24587 0
+      vertex 29.811964 -11 18
+      vertex 29.564145 -12.24587 18
+    endloop
+  endfacet
+  facet normal 0.980785 -0.19509 0
+    outer loop
+      vertex 29.811964 -11 0
       vertex 32 0 0
       vertex 32 0 18
     endloop
   endfacet
   facet normal 0.980785 -0.19509 0
     outer loop
-      vertex 29.564145 -12.24587 0
+      vertex 29.811964 -11 0
       vertex 32 0 18
-      vertex 29.564145 -12.24587 18
+      vertex 29.811964 -11 18
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 0 0 18
+      vertex 32 0 18
+      vertex 29.811964 11 18
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 0 0 18
+      vertex 29.811964 11 18
+      vertex -29.811964 11 18
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 0 0 18
+      vertex -29.811964 11 18
+      vertex -32 0 18
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 0 0 18
+      vertex -32 0 18
+      vertex -29.811964 -11 18
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 0 0 18
+      vertex -29.811964 -11 18
+      vertex 29.811964 -11 18
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 0 0 18
+      vertex 29.811964 -11 18
+      vertex 32 0 18
     endloop
   endfacet
   facet normal 0.976241 0.194186 0.096151
     outer loop
-      vertex 32 0 18
+      vertex 29.811964 11 18
+      vertex 29.564145 12.24587 18
+      vertex 29.773535 11 18.390181
+    endloop
+  endfacet
+  facet normal 0.976241 0.194186 0.096151
+    outer loop
       vertex 29.564145 12.24587 18
       vertex 29.528641 12.231164 18.390181
-    endloop
-  endfacet
-  facet normal 0.976241 0.194186 0.096151
-    outer loop
-      vertex 32 0 18
-      vertex 29.528641 12.231164 18.390181
-      vertex 31.961571 0 18.390181
+      vertex 29.773535 11 18.390181
     endloop
   endfacet
   facet normal 0.827617 0.552996 0.096151
     outer loop
       vertex 29.564145 12.24587 18
       vertex 22.627417 22.627417 18
-      vertex 22.600243 22.600243 18.390181
+      vertex 29.528641 12.231164 18.390181
     endloop
   endfacet
   facet normal 0.827617 0.552996 0.096151
     outer loop
-      vertex 29.564145 12.24587 18
+      vertex 22.627417 22.627417 18
       vertex 22.600243 22.600243 18.390181
       vertex 29.528641 12.231164 18.390181
     endloop
@@ -367,12 +493,12 @@ solid danica
     outer loop
       vertex 22.627417 22.627417 18
       vertex 12.24587 29.564145 18
-      vertex 12.231164 29.528641 18.390181
+      vertex 22.600243 22.600243 18.390181
     endloop
   endfacet
   facet normal 0.552996 0.827617 0.096151
     outer loop
-      vertex 22.627417 22.627417 18
+      vertex 12.24587 29.564145 18
       vertex 12.231164 29.528641 18.390181
       vertex 22.600243 22.600243 18.390181
     endloop
@@ -381,12 +507,12 @@ solid danica
     outer loop
       vertex 12.24587 29.564145 18
       vertex 0 32 18
-      vertex 0 31.961571 18.390181
+      vertex 12.231164 29.528641 18.390181
     endloop
   endfacet
   facet normal 0.194186 0.976241 0.096151
     outer loop
-      vertex 12.24587 29.564145 18
+      vertex 0 32 18
       vertex 0 31.961571 18.390181
       vertex 12.231164 29.528641 18.390181
     endloop
@@ -395,12 +521,12 @@ solid danica
     outer loop
       vertex 0 32 18
       vertex -12.24587 29.564145 18
-      vertex -12.231164 29.528641 18.390181
+      vertex 0 31.961571 18.390181
     endloop
   endfacet
   facet normal -0.194186 0.976241 0.096151
     outer loop
-      vertex 0 32 18
+      vertex -12.24587 29.564145 18
       vertex -12.231164 29.528641 18.390181
       vertex 0 31.961571 18.390181
     endloop
@@ -409,12 +535,12 @@ solid danica
     outer loop
       vertex -12.24587 29.564145 18
       vertex -22.627417 22.627417 18
-      vertex -22.600243 22.600243 18.390181
+      vertex -12.231164 29.528641 18.390181
     endloop
   endfacet
   facet normal -0.552996 0.827617 0.096151
     outer loop
-      vertex -12.24587 29.564145 18
+      vertex -22.627417 22.627417 18
       vertex -22.600243 22.600243 18.390181
       vertex -12.231164 29.528641 18.390181
     endloop
@@ -423,12 +549,12 @@ solid danica
     outer loop
       vertex -22.627417 22.627417 18
       vertex -29.564145 12.24587 18
-      vertex -29.528641 12.231164 18.390181
+      vertex -22.600243 22.600243 18.390181
     endloop
   endfacet
   facet normal -0.827617 0.552996 0.096151
     outer loop
-      vertex -22.627417 22.627417 18
+      vertex -29.564145 12.24587 18
       vertex -29.528641 12.231164 18.390181
       vertex -22.600243 22.600243 18.390181
     endloop
@@ -436,41 +562,41 @@ solid danica
   facet normal -0.976241 0.194186 0.096151
     outer loop
       vertex -29.564145 12.24587 18
-      vertex -32 0 18
-      vertex -31.961571 0 18.390181
+      vertex -29.773535 11 18.390181
+      vertex -29.528641 12.231164 18.390181
     endloop
   endfacet
   facet normal -0.976241 0.194186 0.096151
     outer loop
       vertex -29.564145 12.24587 18
-      vertex -31.961571 0 18.390181
-      vertex -29.528641 12.231164 18.390181
+      vertex -29.811964 11 18
+      vertex -29.773535 11 18.390181
     endloop
   endfacet
   facet normal -0.976241 -0.194186 0.096151
     outer loop
-      vertex -32 0 18
+      vertex -29.811964 -11 18
+      vertex -29.564145 -12.24587 18
+      vertex -29.773535 -11 18.390181
+    endloop
+  endfacet
+  facet normal -0.976241 -0.194186 0.096151
+    outer loop
       vertex -29.564145 -12.24587 18
       vertex -29.528641 -12.231164 18.390181
-    endloop
-  endfacet
-  facet normal -0.976241 -0.194186 0.096151
-    outer loop
-      vertex -32 0 18
-      vertex -29.528641 -12.231164 18.390181
-      vertex -31.961571 0 18.390181
+      vertex -29.773535 -11 18.390181
     endloop
   endfacet
   facet normal -0.827617 -0.552996 0.096151
     outer loop
       vertex -29.564145 -12.24587 18
       vertex -22.627417 -22.627417 18
-      vertex -22.600243 -22.600243 18.390181
+      vertex -29.528641 -12.231164 18.390181
     endloop
   endfacet
   facet normal -0.827617 -0.552996 0.096151
     outer loop
-      vertex -29.564145 -12.24587 18
+      vertex -22.627417 -22.627417 18
       vertex -22.600243 -22.600243 18.390181
       vertex -29.528641 -12.231164 18.390181
     endloop
@@ -479,12 +605,12 @@ solid danica
     outer loop
       vertex -22.627417 -22.627417 18
       vertex -12.24587 -29.564145 18
-      vertex -12.231164 -29.528641 18.390181
+      vertex -22.600243 -22.600243 18.390181
     endloop
   endfacet
   facet normal -0.552996 -0.827617 0.096151
     outer loop
-      vertex -22.627417 -22.627417 18
+      vertex -12.24587 -29.564145 18
       vertex -12.231164 -29.528641 18.390181
       vertex -22.600243 -22.600243 18.390181
     endloop
@@ -493,12 +619,12 @@ solid danica
     outer loop
       vertex -12.24587 -29.564145 18
       vertex 0 -32 18
-      vertex 0 -31.961571 18.390181
+      vertex -12.231164 -29.528641 18.390181
     endloop
   endfacet
   facet normal -0.194186 -0.976241 0.096151
     outer loop
-      vertex -12.24587 -29.564145 18
+      vertex 0 -32 18
       vertex 0 -31.961571 18.390181
       vertex -12.231164 -29.528641 18.390181
     endloop
@@ -507,12 +633,12 @@ solid danica
     outer loop
       vertex 0 -32 18
       vertex 12.24587 -29.564145 18
-      vertex 12.231164 -29.528641 18.390181
+      vertex 0 -31.961571 18.390181
     endloop
   endfacet
   facet normal 0.194186 -0.976241 0.096151
     outer loop
-      vertex 0 -32 18
+      vertex 12.24587 -29.564145 18
       vertex 12.231164 -29.528641 18.390181
       vertex 0 -31.961571 18.390181
     endloop
@@ -521,12 +647,12 @@ solid danica
     outer loop
       vertex 12.24587 -29.564145 18
       vertex 22.627417 -22.627417 18
-      vertex 22.600243 -22.600243 18.390181
+      vertex 12.231164 -29.528641 18.390181
     endloop
   endfacet
   facet normal 0.552996 -0.827617 0.096151
     outer loop
-      vertex 12.24587 -29.564145 18
+      vertex 22.627417 -22.627417 18
       vertex 22.600243 -22.600243 18.390181
       vertex 12.231164 -29.528641 18.390181
     endloop
@@ -535,12 +661,12 @@ solid danica
     outer loop
       vertex 22.627417 -22.627417 18
       vertex 29.564145 -12.24587 18
-      vertex 29.528641 -12.231164 18.390181
+      vertex 22.600243 -22.600243 18.390181
     endloop
   endfacet
   facet normal 0.827617 -0.552996 0.096151
     outer loop
-      vertex 22.627417 -22.627417 18
+      vertex 29.564145 -12.24587 18
       vertex 29.528641 -12.231164 18.390181
       vertex 22.600243 -22.600243 18.390181
     endloop
@@ -548,41 +674,41 @@ solid danica
   facet normal 0.976241 -0.194186 0.096151
     outer loop
       vertex 29.564145 -12.24587 18
-      vertex 32 0 18
-      vertex 31.961571 0 18.390181
+      vertex 29.773535 -11 18.390181
+      vertex 29.528641 -12.231164 18.390181
     endloop
   endfacet
   facet normal 0.976241 -0.194186 0.096151
     outer loop
       vertex 29.564145 -12.24587 18
-      vertex 31.961571 0 18.390181
-      vertex 29.528641 -12.231164 18.390181
+      vertex 29.811964 -11 18
+      vertex 29.773535 -11 18.390181
     endloop
   endfacet
   facet normal 0.940062 0.18699 0.285165
     outer loop
-      vertex 31.961571 0 18.390181
+      vertex 29.773535 11 18.390181
+      vertex 29.528641 12.231164 18.390181
+      vertex 29.659723 11 18.765367
+    endloop
+  endfacet
+  facet normal 0.940062 0.18699 0.285165
+    outer loop
       vertex 29.528641 12.231164 18.390181
       vertex 29.423493 12.18761 18.765367
-    endloop
-  endfacet
-  facet normal 0.940062 0.18699 0.285165
-    outer loop
-      vertex 31.961571 0 18.390181
-      vertex 29.423493 12.18761 18.765367
-      vertex 31.847759 0 18.765367
+      vertex 29.659723 11 18.765367
     endloop
   endfacet
   facet normal 0.796946 0.532502 0.285165
     outer loop
       vertex 29.528641 12.231164 18.390181
       vertex 22.600243 22.600243 18.390181
-      vertex 22.519766 22.519766 18.765367
+      vertex 29.423493 12.18761 18.765367
     endloop
   endfacet
   facet normal 0.796946 0.532502 0.285165
     outer loop
-      vertex 29.528641 12.231164 18.390181
+      vertex 22.600243 22.600243 18.390181
       vertex 22.519766 22.519766 18.765367
       vertex 29.423493 12.18761 18.765367
     endloop
@@ -591,12 +717,12 @@ solid danica
     outer loop
       vertex 22.600243 22.600243 18.390181
       vertex 12.231164 29.528641 18.390181
-      vertex 12.18761 29.423493 18.765367
+      vertex 22.519766 22.519766 18.765367
     endloop
   endfacet
   facet normal 0.532502 0.796946 0.285165
     outer loop
-      vertex 22.600243 22.600243 18.390181
+      vertex 12.231164 29.528641 18.390181
       vertex 12.18761 29.423493 18.765367
       vertex 22.519766 22.519766 18.765367
     endloop
@@ -605,12 +731,12 @@ solid danica
     outer loop
       vertex 12.231164 29.528641 18.390181
       vertex 0 31.961571 18.390181
-      vertex 0 31.847759 18.765367
+      vertex 12.18761 29.423493 18.765367
     endloop
   endfacet
   facet normal 0.18699 0.940062 0.285165
     outer loop
-      vertex 12.231164 29.528641 18.390181
+      vertex 0 31.961571 18.390181
       vertex 0 31.847759 18.765367
       vertex 12.18761 29.423493 18.765367
     endloop
@@ -619,12 +745,12 @@ solid danica
     outer loop
       vertex 0 31.961571 18.390181
       vertex -12.231164 29.528641 18.390181
-      vertex -12.18761 29.423493 18.765367
+      vertex 0 31.847759 18.765367
     endloop
   endfacet
   facet normal -0.18699 0.940062 0.285165
     outer loop
-      vertex 0 31.961571 18.390181
+      vertex -12.231164 29.528641 18.390181
       vertex -12.18761 29.423493 18.765367
       vertex 0 31.847759 18.765367
     endloop
@@ -633,12 +759,12 @@ solid danica
     outer loop
       vertex -12.231164 29.528641 18.390181
       vertex -22.600243 22.600243 18.390181
-      vertex -22.519766 22.519766 18.765367
+      vertex -12.18761 29.423493 18.765367
     endloop
   endfacet
   facet normal -0.532502 0.796946 0.285165
     outer loop
-      vertex -12.231164 29.528641 18.390181
+      vertex -22.600243 22.600243 18.390181
       vertex -22.519766 22.519766 18.765367
       vertex -12.18761 29.423493 18.765367
     endloop
@@ -647,12 +773,12 @@ solid danica
     outer loop
       vertex -22.600243 22.600243 18.390181
       vertex -29.528641 12.231164 18.390181
-      vertex -29.423493 12.18761 18.765367
+      vertex -22.519766 22.519766 18.765367
     endloop
   endfacet
   facet normal -0.796946 0.532502 0.285165
     outer loop
-      vertex -22.600243 22.600243 18.390181
+      vertex -29.528641 12.231164 18.390181
       vertex -29.423493 12.18761 18.765367
       vertex -22.519766 22.519766 18.765367
     endloop
@@ -660,41 +786,41 @@ solid danica
   facet normal -0.940062 0.18699 0.285165
     outer loop
       vertex -29.528641 12.231164 18.390181
-      vertex -31.961571 0 18.390181
-      vertex -31.847759 0 18.765367
+      vertex -29.659723 11 18.765367
+      vertex -29.423493 12.18761 18.765367
     endloop
   endfacet
   facet normal -0.940062 0.18699 0.285165
     outer loop
       vertex -29.528641 12.231164 18.390181
-      vertex -31.847759 0 18.765367
-      vertex -29.423493 12.18761 18.765367
+      vertex -29.773535 11 18.390181
+      vertex -29.659723 11 18.765367
     endloop
   endfacet
   facet normal -0.940062 -0.18699 0.285165
     outer loop
-      vertex -31.961571 0 18.390181
+      vertex -29.773535 -11 18.390181
+      vertex -29.528641 -12.231164 18.390181
+      vertex -29.659723 -11 18.765367
+    endloop
+  endfacet
+  facet normal -0.940062 -0.18699 0.285165
+    outer loop
       vertex -29.528641 -12.231164 18.390181
       vertex -29.423493 -12.18761 18.765367
-    endloop
-  endfacet
-  facet normal -0.940062 -0.18699 0.285165
-    outer loop
-      vertex -31.961571 0 18.390181
-      vertex -29.423493 -12.18761 18.765367
-      vertex -31.847759 0 18.765367
+      vertex -29.659723 -11 18.765367
     endloop
   endfacet
   facet normal -0.796946 -0.532502 0.285165
     outer loop
       vertex -29.528641 -12.231164 18.390181
       vertex -22.600243 -22.600243 18.390181
-      vertex -22.519766 -22.519766 18.765367
+      vertex -29.423493 -12.18761 18.765367
     endloop
   endfacet
   facet normal -0.796946 -0.532502 0.285165
     outer loop
-      vertex -29.528641 -12.231164 18.390181
+      vertex -22.600243 -22.600243 18.390181
       vertex -22.519766 -22.519766 18.765367
       vertex -29.423493 -12.18761 18.765367
     endloop
@@ -703,12 +829,12 @@ solid danica
     outer loop
       vertex -22.600243 -22.600243 18.390181
       vertex -12.231164 -29.528641 18.390181
-      vertex -12.18761 -29.423493 18.765367
+      vertex -22.519766 -22.519766 18.765367
     endloop
   endfacet
   facet normal -0.532502 -0.796946 0.285165
     outer loop
-      vertex -22.600243 -22.600243 18.390181
+      vertex -12.231164 -29.528641 18.390181
       vertex -12.18761 -29.423493 18.765367
       vertex -22.519766 -22.519766 18.765367
     endloop
@@ -717,12 +843,12 @@ solid danica
     outer loop
       vertex -12.231164 -29.528641 18.390181
       vertex 0 -31.961571 18.390181
-      vertex 0 -31.847759 18.765367
+      vertex -12.18761 -29.423493 18.765367
     endloop
   endfacet
   facet normal -0.18699 -0.940062 0.285165
     outer loop
-      vertex -12.231164 -29.528641 18.390181
+      vertex 0 -31.961571 18.390181
       vertex 0 -31.847759 18.765367
       vertex -12.18761 -29.423493 18.765367
     endloop
@@ -731,12 +857,12 @@ solid danica
     outer loop
       vertex 0 -31.961571 18.390181
       vertex 12.231164 -29.528641 18.390181
-      vertex 12.18761 -29.423493 18.765367
+      vertex 0 -31.847759 18.765367
     endloop
   endfacet
   facet normal 0.18699 -0.940062 0.285165
     outer loop
-      vertex 0 -31.961571 18.390181
+      vertex 12.231164 -29.528641 18.390181
       vertex 12.18761 -29.423493 18.765367
       vertex 0 -31.847759 18.765367
     endloop
@@ -745,12 +871,12 @@ solid danica
     outer loop
       vertex 12.231164 -29.528641 18.390181
       vertex 22.600243 -22.600243 18.390181
-      vertex 22.519766 -22.519766 18.765367
+      vertex 12.18761 -29.423493 18.765367
     endloop
   endfacet
   facet normal 0.532502 -0.796946 0.285165
     outer loop
-      vertex 12.231164 -29.528641 18.390181
+      vertex 22.600243 -22.600243 18.390181
       vertex 22.519766 -22.519766 18.765367
       vertex 12.18761 -29.423493 18.765367
     endloop
@@ -759,12 +885,12 @@ solid danica
     outer loop
       vertex 22.600243 -22.600243 18.390181
       vertex 29.528641 -12.231164 18.390181
-      vertex 29.423493 -12.18761 18.765367
+      vertex 22.519766 -22.519766 18.765367
     endloop
   endfacet
   facet normal 0.796946 -0.532502 0.285165
     outer loop
-      vertex 22.600243 -22.600243 18.390181
+      vertex 29.528641 -12.231164 18.390181
       vertex 29.423493 -12.18761 18.765367
       vertex 22.519766 -22.519766 18.765367
     endloop
@@ -772,41 +898,41 @@ solid danica
   facet normal 0.940062 -0.18699 0.285165
     outer loop
       vertex 29.528641 -12.231164 18.390181
-      vertex 31.961571 0 18.390181
-      vertex 31.847759 0 18.765367
+      vertex 29.659723 -11 18.765367
+      vertex 29.423493 -12.18761 18.765367
     endloop
   endfacet
   facet normal 0.940062 -0.18699 0.285165
     outer loop
       vertex 29.528641 -12.231164 18.390181
-      vertex 31.847759 0 18.765367
-      vertex 29.423493 -12.18761 18.765367
+      vertex 29.773535 -11 18.390181
+      vertex 29.659723 -11 18.765367
     endloop
   endfacet
   facet normal 0.868657 0.172787 0.464307
     outer loop
-      vertex 31.847759 0 18.765367
+      vertex 29.659723 11 18.765367
+      vertex 29.423493 12.18761 18.765367
+      vertex 29.474903 11 19.11114
+    endloop
+  endfacet
+  facet normal 0.868657 0.172787 0.464307
+    outer loop
       vertex 29.423493 12.18761 18.765367
       vertex 29.252741 12.116882 19.11114
-    endloop
-  endfacet
-  facet normal 0.868657 0.172787 0.464307
-    outer loop
-      vertex 31.847759 0 18.765367
-      vertex 29.252741 12.116882 19.11114
-      vertex 31.662939 0 19.11114
+      vertex 29.474903 11 19.11114
     endloop
   endfacet
   facet normal 0.736411 0.492054 0.464307
     outer loop
       vertex 29.423493 12.18761 18.765367
       vertex 22.519766 22.519766 18.765367
-      vertex 22.389079 22.389079 19.11114
+      vertex 29.252741 12.116882 19.11114
     endloop
   endfacet
   facet normal 0.736411 0.492054 0.464307
     outer loop
-      vertex 29.423493 12.18761 18.765367
+      vertex 22.519766 22.519766 18.765367
       vertex 22.389079 22.389079 19.11114
       vertex 29.252741 12.116882 19.11114
     endloop
@@ -815,12 +941,12 @@ solid danica
     outer loop
       vertex 22.519766 22.519766 18.765367
       vertex 12.18761 29.423493 18.765367
-      vertex 12.116882 29.252741 19.11114
+      vertex 22.389079 22.389079 19.11114
     endloop
   endfacet
   facet normal 0.492054 0.736411 0.464307
     outer loop
-      vertex 22.519766 22.519766 18.765367
+      vertex 12.18761 29.423493 18.765367
       vertex 12.116882 29.252741 19.11114
       vertex 22.389079 22.389079 19.11114
     endloop
@@ -829,12 +955,12 @@ solid danica
     outer loop
       vertex 12.18761 29.423493 18.765367
       vertex 0 31.847759 18.765367
-      vertex 0 31.662939 19.11114
+      vertex 12.116882 29.252741 19.11114
     endloop
   endfacet
   facet normal 0.172787 0.868657 0.464307
     outer loop
-      vertex 12.18761 29.423493 18.765367
+      vertex 0 31.847759 18.765367
       vertex 0 31.662939 19.11114
       vertex 12.116882 29.252741 19.11114
     endloop
@@ -843,12 +969,12 @@ solid danica
     outer loop
       vertex 0 31.847759 18.765367
       vertex -12.18761 29.423493 18.765367
-      vertex -12.116882 29.252741 19.11114
+      vertex 0 31.662939 19.11114
     endloop
   endfacet
   facet normal -0.172787 0.868657 0.464307
     outer loop
-      vertex 0 31.847759 18.765367
+      vertex -12.18761 29.423493 18.765367
       vertex -12.116882 29.252741 19.11114
       vertex 0 31.662939 19.11114
     endloop
@@ -857,12 +983,12 @@ solid danica
     outer loop
       vertex -12.18761 29.423493 18.765367
       vertex -22.519766 22.519766 18.765367
-      vertex -22.389079 22.389079 19.11114
+      vertex -12.116882 29.252741 19.11114
     endloop
   endfacet
   facet normal -0.492054 0.736411 0.464307
     outer loop
-      vertex -12.18761 29.423493 18.765367
+      vertex -22.519766 22.519766 18.765367
       vertex -22.389079 22.389079 19.11114
       vertex -12.116882 29.252741 19.11114
     endloop
@@ -871,12 +997,12 @@ solid danica
     outer loop
       vertex -22.519766 22.519766 18.765367
       vertex -29.423493 12.18761 18.765367
-      vertex -29.252741 12.116882 19.11114
+      vertex -22.389079 22.389079 19.11114
     endloop
   endfacet
   facet normal -0.736411 0.492054 0.464307
     outer loop
-      vertex -22.519766 22.519766 18.765367
+      vertex -29.423493 12.18761 18.765367
       vertex -29.252741 12.116882 19.11114
       vertex -22.389079 22.389079 19.11114
     endloop
@@ -884,41 +1010,41 @@ solid danica
   facet normal -0.868657 0.172787 0.464307
     outer loop
       vertex -29.423493 12.18761 18.765367
-      vertex -31.847759 0 18.765367
-      vertex -31.662939 0 19.11114
+      vertex -29.474903 11 19.11114
+      vertex -29.252741 12.116882 19.11114
     endloop
   endfacet
   facet normal -0.868657 0.172787 0.464307
     outer loop
       vertex -29.423493 12.18761 18.765367
-      vertex -31.662939 0 19.11114
-      vertex -29.252741 12.116882 19.11114
+      vertex -29.659723 11 18.765367
+      vertex -29.474903 11 19.11114
     endloop
   endfacet
   facet normal -0.868657 -0.172787 0.464307
     outer loop
-      vertex -31.847759 0 18.765367
+      vertex -29.659723 -11 18.765367
+      vertex -29.423493 -12.18761 18.765367
+      vertex -29.474903 -11 19.11114
+    endloop
+  endfacet
+  facet normal -0.868657 -0.172787 0.464307
+    outer loop
       vertex -29.423493 -12.18761 18.765367
       vertex -29.252741 -12.116882 19.11114
-    endloop
-  endfacet
-  facet normal -0.868657 -0.172787 0.464307
-    outer loop
-      vertex -31.847759 0 18.765367
-      vertex -29.252741 -12.116882 19.11114
-      vertex -31.662939 0 19.11114
+      vertex -29.474903 -11 19.11114
     endloop
   endfacet
   facet normal -0.736411 -0.492054 0.464307
     outer loop
       vertex -29.423493 -12.18761 18.765367
       vertex -22.519766 -22.519766 18.765367
-      vertex -22.389079 -22.389079 19.11114
+      vertex -29.252741 -12.116882 19.11114
     endloop
   endfacet
   facet normal -0.736411 -0.492054 0.464307
     outer loop
-      vertex -29.423493 -12.18761 18.765367
+      vertex -22.519766 -22.519766 18.765367
       vertex -22.389079 -22.389079 19.11114
       vertex -29.252741 -12.116882 19.11114
     endloop
@@ -927,12 +1053,12 @@ solid danica
     outer loop
       vertex -22.519766 -22.519766 18.765367
       vertex -12.18761 -29.423493 18.765367
-      vertex -12.116882 -29.252741 19.11114
+      vertex -22.389079 -22.389079 19.11114
     endloop
   endfacet
   facet normal -0.492054 -0.736411 0.464307
     outer loop
-      vertex -22.519766 -22.519766 18.765367
+      vertex -12.18761 -29.423493 18.765367
       vertex -12.116882 -29.252741 19.11114
       vertex -22.389079 -22.389079 19.11114
     endloop
@@ -941,12 +1067,12 @@ solid danica
     outer loop
       vertex -12.18761 -29.423493 18.765367
       vertex 0 -31.847759 18.765367
-      vertex 0 -31.662939 19.11114
+      vertex -12.116882 -29.252741 19.11114
     endloop
   endfacet
   facet normal -0.172787 -0.868657 0.464307
     outer loop
-      vertex -12.18761 -29.423493 18.765367
+      vertex 0 -31.847759 18.765367
       vertex 0 -31.662939 19.11114
       vertex -12.116882 -29.252741 19.11114
     endloop
@@ -955,12 +1081,12 @@ solid danica
     outer loop
       vertex 0 -31.847759 18.765367
       vertex 12.18761 -29.423493 18.765367
-      vertex 12.116882 -29.252741 19.11114
+      vertex 0 -31.662939 19.11114
     endloop
   endfacet
   facet normal 0.172787 -0.868657 0.464307
     outer loop
-      vertex 0 -31.847759 18.765367
+      vertex 12.18761 -29.423493 18.765367
       vertex 12.116882 -29.252741 19.11114
       vertex 0 -31.662939 19.11114
     endloop
@@ -969,12 +1095,12 @@ solid danica
     outer loop
       vertex 12.18761 -29.423493 18.765367
       vertex 22.519766 -22.519766 18.765367
-      vertex 22.389079 -22.389079 19.11114
+      vertex 12.116882 -29.252741 19.11114
     endloop
   endfacet
   facet normal 0.492054 -0.736411 0.464307
     outer loop
-      vertex 12.18761 -29.423493 18.765367
+      vertex 22.519766 -22.519766 18.765367
       vertex 22.389079 -22.389079 19.11114
       vertex 12.116882 -29.252741 19.11114
     endloop
@@ -983,12 +1109,12 @@ solid danica
     outer loop
       vertex 22.519766 -22.519766 18.765367
       vertex 29.423493 -12.18761 18.765367
-      vertex 29.252741 -12.116882 19.11114
+      vertex 22.389079 -22.389079 19.11114
     endloop
   endfacet
   facet normal 0.736411 -0.492054 0.464307
     outer loop
-      vertex 22.519766 -22.519766 18.765367
+      vertex 29.423493 -12.18761 18.765367
       vertex 29.252741 -12.116882 19.11114
       vertex 22.389079 -22.389079 19.11114
     endloop
@@ -996,41 +1122,41 @@ solid danica
   facet normal 0.868657 -0.172787 0.464307
     outer loop
       vertex 29.423493 -12.18761 18.765367
-      vertex 31.847759 0 18.765367
-      vertex 31.662939 0 19.11114
+      vertex 29.474903 -11 19.11114
+      vertex 29.252741 -12.116882 19.11114
     endloop
   endfacet
   facet normal 0.868657 -0.172787 0.464307
     outer loop
       vertex 29.423493 -12.18761 18.765367
-      vertex 31.662939 0 19.11114
-      vertex 29.252741 -12.116882 19.11114
+      vertex 29.659723 -11 18.765367
+      vertex 29.474903 -11 19.11114
     endloop
   endfacet
   facet normal 0.764031 0.151975 0.627024
     outer loop
-      vertex 31.662939 0 19.11114
+      vertex 29.474903 11 19.11114
+      vertex 29.252741 12.116882 19.11114
+      vertex 29.226178 11 19.414214
+    endloop
+  endfacet
+  facet normal 0.764031 0.151975 0.627024
+    outer loop
       vertex 29.252741 12.116882 19.11114
       vertex 29.022949 12.021699 19.414214
-    endloop
-  endfacet
-  facet normal 0.764031 0.151975 0.627024
-    outer loop
-      vertex 31.662939 0 19.11114
-      vertex 29.022949 12.021699 19.414214
-      vertex 31.414214 0 19.414214
+      vertex 29.226178 11 19.414214
     endloop
   endfacet
   facet normal 0.647715 0.432789 0.627024
     outer loop
       vertex 29.252741 12.116882 19.11114
       vertex 22.389079 22.389079 19.11114
-      vertex 22.213203 22.213203 19.414214
+      vertex 29.022949 12.021699 19.414214
     endloop
   endfacet
   facet normal 0.647715 0.432789 0.627024
     outer loop
-      vertex 29.252741 12.116882 19.11114
+      vertex 22.389079 22.389079 19.11114
       vertex 22.213203 22.213203 19.414214
       vertex 29.022949 12.021699 19.414214
     endloop
@@ -1039,12 +1165,12 @@ solid danica
     outer loop
       vertex 22.389079 22.389079 19.11114
       vertex 12.116882 29.252741 19.11114
-      vertex 12.021699 29.022949 19.414214
+      vertex 22.213203 22.213203 19.414214
     endloop
   endfacet
   facet normal 0.432789 0.647715 0.627024
     outer loop
-      vertex 22.389079 22.389079 19.11114
+      vertex 12.116882 29.252741 19.11114
       vertex 12.021699 29.022949 19.414214
       vertex 22.213203 22.213203 19.414214
     endloop
@@ -1053,12 +1179,12 @@ solid danica
     outer loop
       vertex 12.116882 29.252741 19.11114
       vertex 0 31.662939 19.11114
-      vertex 0 31.414214 19.414214
+      vertex 12.021699 29.022949 19.414214
     endloop
   endfacet
   facet normal 0.151975 0.764031 0.627024
     outer loop
-      vertex 12.116882 29.252741 19.11114
+      vertex 0 31.662939 19.11114
       vertex 0 31.414214 19.414214
       vertex 12.021699 29.022949 19.414214
     endloop
@@ -1067,12 +1193,12 @@ solid danica
     outer loop
       vertex 0 31.662939 19.11114
       vertex -12.116882 29.252741 19.11114
-      vertex -12.021699 29.022949 19.414214
+      vertex 0 31.414214 19.414214
     endloop
   endfacet
   facet normal -0.151975 0.764031 0.627024
     outer loop
-      vertex 0 31.662939 19.11114
+      vertex -12.116882 29.252741 19.11114
       vertex -12.021699 29.022949 19.414214
       vertex 0 31.414214 19.414214
     endloop
@@ -1081,12 +1207,12 @@ solid danica
     outer loop
       vertex -12.116882 29.252741 19.11114
       vertex -22.389079 22.389079 19.11114
-      vertex -22.213203 22.213203 19.414214
+      vertex -12.021699 29.022949 19.414214
     endloop
   endfacet
   facet normal -0.432789 0.647715 0.627024
     outer loop
-      vertex -12.116882 29.252741 19.11114
+      vertex -22.389079 22.389079 19.11114
       vertex -22.213203 22.213203 19.414214
       vertex -12.021699 29.022949 19.414214
     endloop
@@ -1095,12 +1221,12 @@ solid danica
     outer loop
       vertex -22.389079 22.389079 19.11114
       vertex -29.252741 12.116882 19.11114
-      vertex -29.022949 12.021699 19.414214
+      vertex -22.213203 22.213203 19.414214
     endloop
   endfacet
   facet normal -0.647715 0.432789 0.627024
     outer loop
-      vertex -22.389079 22.389079 19.11114
+      vertex -29.252741 12.116882 19.11114
       vertex -29.022949 12.021699 19.414214
       vertex -22.213203 22.213203 19.414214
     endloop
@@ -1108,41 +1234,41 @@ solid danica
   facet normal -0.764031 0.151975 0.627024
     outer loop
       vertex -29.252741 12.116882 19.11114
-      vertex -31.662939 0 19.11114
-      vertex -31.414214 0 19.414214
+      vertex -29.226178 11 19.414214
+      vertex -29.022949 12.021699 19.414214
     endloop
   endfacet
   facet normal -0.764031 0.151975 0.627024
     outer loop
       vertex -29.252741 12.116882 19.11114
-      vertex -31.414214 0 19.414214
-      vertex -29.022949 12.021699 19.414214
+      vertex -29.474903 11 19.11114
+      vertex -29.226178 11 19.414214
     endloop
   endfacet
   facet normal -0.764031 -0.151975 0.627024
     outer loop
-      vertex -31.662939 0 19.11114
+      vertex -29.474903 -11 19.11114
+      vertex -29.252741 -12.116882 19.11114
+      vertex -29.226178 -11 19.414214
+    endloop
+  endfacet
+  facet normal -0.764031 -0.151975 0.627024
+    outer loop
       vertex -29.252741 -12.116882 19.11114
       vertex -29.022949 -12.021699 19.414214
-    endloop
-  endfacet
-  facet normal -0.764031 -0.151975 0.627024
-    outer loop
-      vertex -31.662939 0 19.11114
-      vertex -29.022949 -12.021699 19.414214
-      vertex -31.414214 0 19.414214
+      vertex -29.226178 -11 19.414214
     endloop
   endfacet
   facet normal -0.647715 -0.432789 0.627024
     outer loop
       vertex -29.252741 -12.116882 19.11114
       vertex -22.389079 -22.389079 19.11114
-      vertex -22.213203 -22.213203 19.414214
+      vertex -29.022949 -12.021699 19.414214
     endloop
   endfacet
   facet normal -0.647715 -0.432789 0.627024
     outer loop
-      vertex -29.252741 -12.116882 19.11114
+      vertex -22.389079 -22.389079 19.11114
       vertex -22.213203 -22.213203 19.414214
       vertex -29.022949 -12.021699 19.414214
     endloop
@@ -1151,12 +1277,12 @@ solid danica
     outer loop
       vertex -22.389079 -22.389079 19.11114
       vertex -12.116882 -29.252741 19.11114
-      vertex -12.021699 -29.022949 19.414214
+      vertex -22.213203 -22.213203 19.414214
     endloop
   endfacet
   facet normal -0.432789 -0.647715 0.627024
     outer loop
-      vertex -22.389079 -22.389079 19.11114
+      vertex -12.116882 -29.252741 19.11114
       vertex -12.021699 -29.022949 19.414214
       vertex -22.213203 -22.213203 19.414214
     endloop
@@ -1165,12 +1291,12 @@ solid danica
     outer loop
       vertex -12.116882 -29.252741 19.11114
       vertex 0 -31.662939 19.11114
-      vertex 0 -31.414214 19.414214
+      vertex -12.021699 -29.022949 19.414214
     endloop
   endfacet
   facet normal -0.151975 -0.764031 0.627024
     outer loop
-      vertex -12.116882 -29.252741 19.11114
+      vertex 0 -31.662939 19.11114
       vertex 0 -31.414214 19.414214
       vertex -12.021699 -29.022949 19.414214
     endloop
@@ -1179,12 +1305,12 @@ solid danica
     outer loop
       vertex 0 -31.662939 19.11114
       vertex 12.116882 -29.252741 19.11114
-      vertex 12.021699 -29.022949 19.414214
+      vertex 0 -31.414214 19.414214
     endloop
   endfacet
   facet normal 0.151975 -0.764031 0.627024
     outer loop
-      vertex 0 -31.662939 19.11114
+      vertex 12.116882 -29.252741 19.11114
       vertex 12.021699 -29.022949 19.414214
       vertex 0 -31.414214 19.414214
     endloop
@@ -1193,12 +1319,12 @@ solid danica
     outer loop
       vertex 12.116882 -29.252741 19.11114
       vertex 22.389079 -22.389079 19.11114
-      vertex 22.213203 -22.213203 19.414214
+      vertex 12.021699 -29.022949 19.414214
     endloop
   endfacet
   facet normal 0.432789 -0.647715 0.627024
     outer loop
-      vertex 12.116882 -29.252741 19.11114
+      vertex 22.389079 -22.389079 19.11114
       vertex 22.213203 -22.213203 19.414214
       vertex 12.021699 -29.022949 19.414214
     endloop
@@ -1207,12 +1333,12 @@ solid danica
     outer loop
       vertex 22.389079 -22.389079 19.11114
       vertex 29.252741 -12.116882 19.11114
-      vertex 29.022949 -12.021699 19.414214
+      vertex 22.213203 -22.213203 19.414214
     endloop
   endfacet
   facet normal 0.647715 -0.432789 0.627024
     outer loop
-      vertex 22.389079 -22.389079 19.11114
+      vertex 29.252741 -12.116882 19.11114
       vertex 29.022949 -12.021699 19.414214
       vertex 22.213203 -22.213203 19.414214
     endloop
@@ -1220,41 +1346,41 @@ solid danica
   facet normal 0.764031 -0.151975 0.627024
     outer loop
       vertex 29.252741 -12.116882 19.11114
-      vertex 31.662939 0 19.11114
-      vertex 31.414214 0 19.414214
+      vertex 29.226178 -11 19.414214
+      vertex 29.022949 -12.021699 19.414214
     endloop
   endfacet
   facet normal 0.764031 -0.151975 0.627024
     outer loop
       vertex 29.252741 -12.116882 19.11114
-      vertex 31.414214 0 19.414214
-      vertex 29.022949 -12.021699 19.414214
+      vertex 29.474903 -11 19.11114
+      vertex 29.226178 -11 19.414214
     endloop
   endfacet
   facet normal 0.629402 0.125196 0.766928
     outer loop
-      vertex 31.414214 0 19.414214
+      vertex 29.226178 11 19.414214
+      vertex 29.022949 12.021699 19.414214
+      vertex 28.923104 11 19.662939
+    endloop
+  endfacet
+  facet normal 0.629402 0.125196 0.766928
+    outer loop
       vertex 29.022949 12.021699 19.414214
       vertex 28.742946 11.905718 19.662939
-    endloop
-  endfacet
-  facet normal 0.629402 0.125196 0.766928
-    outer loop
-      vertex 31.414214 0 19.414214
-      vertex 28.742946 11.905718 19.662939
-      vertex 31.11114 0 19.662939
+      vertex 28.923104 11 19.662939
     endloop
   endfacet
   facet normal 0.533581 0.356528 0.766928
     outer loop
       vertex 29.022949 12.021699 19.414214
       vertex 22.213203 22.213203 19.414214
-      vertex 21.998898 21.998898 19.662939
+      vertex 28.742946 11.905718 19.662939
     endloop
   endfacet
   facet normal 0.533581 0.356528 0.766928
     outer loop
-      vertex 29.022949 12.021699 19.414214
+      vertex 22.213203 22.213203 19.414214
       vertex 21.998898 21.998898 19.662939
       vertex 28.742946 11.905718 19.662939
     endloop
@@ -1263,12 +1389,12 @@ solid danica
     outer loop
       vertex 22.213203 22.213203 19.414214
       vertex 12.021699 29.022949 19.414214
-      vertex 11.905718 28.742946 19.662939
+      vertex 21.998898 21.998898 19.662939
     endloop
   endfacet
   facet normal 0.356528 0.533581 0.766928
     outer loop
-      vertex 22.213203 22.213203 19.414214
+      vertex 12.021699 29.022949 19.414214
       vertex 11.905718 28.742946 19.662939
       vertex 21.998898 21.998898 19.662939
     endloop
@@ -1277,12 +1403,12 @@ solid danica
     outer loop
       vertex 12.021699 29.022949 19.414214
       vertex 0 31.414214 19.414214
-      vertex 0 31.11114 19.662939
+      vertex 11.905718 28.742946 19.662939
     endloop
   endfacet
   facet normal 0.125196 0.629402 0.766928
     outer loop
-      vertex 12.021699 29.022949 19.414214
+      vertex 0 31.414214 19.414214
       vertex 0 31.11114 19.662939
       vertex 11.905718 28.742946 19.662939
     endloop
@@ -1291,12 +1417,12 @@ solid danica
     outer loop
       vertex 0 31.414214 19.414214
       vertex -12.021699 29.022949 19.414214
-      vertex -11.905718 28.742946 19.662939
+      vertex 0 31.11114 19.662939
     endloop
   endfacet
   facet normal -0.125196 0.629402 0.766928
     outer loop
-      vertex 0 31.414214 19.414214
+      vertex -12.021699 29.022949 19.414214
       vertex -11.905718 28.742946 19.662939
       vertex 0 31.11114 19.662939
     endloop
@@ -1305,12 +1431,12 @@ solid danica
     outer loop
       vertex -12.021699 29.022949 19.414214
       vertex -22.213203 22.213203 19.414214
-      vertex -21.998898 21.998898 19.662939
+      vertex -11.905718 28.742946 19.662939
     endloop
   endfacet
   facet normal -0.356528 0.533581 0.766928
     outer loop
-      vertex -12.021699 29.022949 19.414214
+      vertex -22.213203 22.213203 19.414214
       vertex -21.998898 21.998898 19.662939
       vertex -11.905718 28.742946 19.662939
     endloop
@@ -1319,12 +1445,12 @@ solid danica
     outer loop
       vertex -22.213203 22.213203 19.414214
       vertex -29.022949 12.021699 19.414214
-      vertex -28.742946 11.905718 19.662939
+      vertex -21.998898 21.998898 19.662939
     endloop
   endfacet
   facet normal -0.533581 0.356528 0.766928
     outer loop
-      vertex -22.213203 22.213203 19.414214
+      vertex -29.022949 12.021699 19.414214
       vertex -28.742946 11.905718 19.662939
       vertex -21.998898 21.998898 19.662939
     endloop
@@ -1332,41 +1458,41 @@ solid danica
   facet normal -0.629402 0.125196 0.766928
     outer loop
       vertex -29.022949 12.021699 19.414214
-      vertex -31.414214 0 19.414214
-      vertex -31.11114 0 19.662939
+      vertex -28.923104 11 19.662939
+      vertex -28.742946 11.905718 19.662939
     endloop
   endfacet
   facet normal -0.629402 0.125196 0.766928
     outer loop
       vertex -29.022949 12.021699 19.414214
-      vertex -31.11114 0 19.662939
-      vertex -28.742946 11.905718 19.662939
+      vertex -29.226178 11 19.414214
+      vertex -28.923104 11 19.662939
     endloop
   endfacet
   facet normal -0.629402 -0.125196 0.766928
     outer loop
-      vertex -31.414214 0 19.414214
+      vertex -29.226178 -11 19.414214
+      vertex -29.022949 -12.021699 19.414214
+      vertex -28.923104 -11 19.662939
+    endloop
+  endfacet
+  facet normal -0.629402 -0.125196 0.766928
+    outer loop
       vertex -29.022949 -12.021699 19.414214
       vertex -28.742946 -11.905718 19.662939
-    endloop
-  endfacet
-  facet normal -0.629402 -0.125196 0.766928
-    outer loop
-      vertex -31.414214 0 19.414214
-      vertex -28.742946 -11.905718 19.662939
-      vertex -31.11114 0 19.662939
+      vertex -28.923104 -11 19.662939
     endloop
   endfacet
   facet normal -0.533581 -0.356528 0.766928
     outer loop
       vertex -29.022949 -12.021699 19.414214
       vertex -22.213203 -22.213203 19.414214
-      vertex -21.998898 -21.998898 19.662939
+      vertex -28.742946 -11.905718 19.662939
     endloop
   endfacet
   facet normal -0.533581 -0.356528 0.766928
     outer loop
-      vertex -29.022949 -12.021699 19.414214
+      vertex -22.213203 -22.213203 19.414214
       vertex -21.998898 -21.998898 19.662939
       vertex -28.742946 -11.905718 19.662939
     endloop
@@ -1375,12 +1501,12 @@ solid danica
     outer loop
       vertex -22.213203 -22.213203 19.414214
       vertex -12.021699 -29.022949 19.414214
-      vertex -11.905718 -28.742946 19.662939
+      vertex -21.998898 -21.998898 19.662939
     endloop
   endfacet
   facet normal -0.356528 -0.533581 0.766928
     outer loop
-      vertex -22.213203 -22.213203 19.414214
+      vertex -12.021699 -29.022949 19.414214
       vertex -11.905718 -28.742946 19.662939
       vertex -21.998898 -21.998898 19.662939
     endloop
@@ -1389,12 +1515,12 @@ solid danica
     outer loop
       vertex -12.021699 -29.022949 19.414214
       vertex 0 -31.414214 19.414214
-      vertex 0 -31.11114 19.662939
+      vertex -11.905718 -28.742946 19.662939
     endloop
   endfacet
   facet normal -0.125196 -0.629402 0.766928
     outer loop
-      vertex -12.021699 -29.022949 19.414214
+      vertex 0 -31.414214 19.414214
       vertex 0 -31.11114 19.662939
       vertex -11.905718 -28.742946 19.662939
     endloop
@@ -1403,12 +1529,12 @@ solid danica
     outer loop
       vertex 0 -31.414214 19.414214
       vertex 12.021699 -29.022949 19.414214
-      vertex 11.905718 -28.742946 19.662939
+      vertex 0 -31.11114 19.662939
     endloop
   endfacet
   facet normal 0.125196 -0.629402 0.766928
     outer loop
-      vertex 0 -31.414214 19.414214
+      vertex 12.021699 -29.022949 19.414214
       vertex 11.905718 -28.742946 19.662939
       vertex 0 -31.11114 19.662939
     endloop
@@ -1417,12 +1543,12 @@ solid danica
     outer loop
       vertex 12.021699 -29.022949 19.414214
       vertex 22.213203 -22.213203 19.414214
-      vertex 21.998898 -21.998898 19.662939
+      vertex 11.905718 -28.742946 19.662939
     endloop
   endfacet
   facet normal 0.356528 -0.533581 0.766928
     outer loop
-      vertex 12.021699 -29.022949 19.414214
+      vertex 22.213203 -22.213203 19.414214
       vertex 21.998898 -21.998898 19.662939
       vertex 11.905718 -28.742946 19.662939
     endloop
@@ -1431,12 +1557,12 @@ solid danica
     outer loop
       vertex 22.213203 -22.213203 19.414214
       vertex 29.022949 -12.021699 19.414214
-      vertex 28.742946 -11.905718 19.662939
+      vertex 21.998898 -21.998898 19.662939
     endloop
   endfacet
   facet normal 0.533581 -0.356528 0.766928
     outer loop
-      vertex 22.213203 -22.213203 19.414214
+      vertex 29.022949 -12.021699 19.414214
       vertex 28.742946 -11.905718 19.662939
       vertex 21.998898 -21.998898 19.662939
     endloop
@@ -1444,41 +1570,41 @@ solid danica
   facet normal 0.629402 -0.125196 0.766928
     outer loop
       vertex 29.022949 -12.021699 19.414214
-      vertex 31.414214 0 19.414214
-      vertex 31.11114 0 19.662939
+      vertex 28.923104 -11 19.662939
+      vertex 28.742946 -11.905718 19.662939
     endloop
   endfacet
   facet normal 0.629402 -0.125196 0.766928
     outer loop
       vertex 29.022949 -12.021699 19.414214
-      vertex 31.11114 0 19.662939
-      vertex 28.742946 -11.905718 19.662939
+      vertex 29.226178 -11 19.414214
+      vertex 28.923104 -11 19.662939
     endloop
   endfacet
   facet normal 0.469338 0.093357 0.87807
     outer loop
-      vertex 31.11114 0 19.662939
+      vertex 28.923104 11 19.662939
+      vertex 28.742946 11.905718 19.662939
+      vertex 28.577331 11 19.847759
+    endloop
+  endfacet
+  facet normal 0.469338 0.093357 0.87807
+    outer loop
       vertex 28.742946 11.905718 19.662939
       vertex 28.423493 11.773396 19.847759
-    endloop
-  endfacet
-  facet normal 0.469338 0.093357 0.87807
-    outer loop
-      vertex 31.11114 0 19.662939
-      vertex 28.423493 11.773396 19.847759
-      vertex 30.765367 0 19.847759
+      vertex 28.577331 11 19.847759
     endloop
   endfacet
   facet normal 0.397886 0.265859 0.87807
     outer loop
       vertex 28.742946 11.905718 19.662939
       vertex 21.998898 21.998898 19.662939
-      vertex 21.7544 21.7544 19.847759
+      vertex 28.423493 11.773396 19.847759
     endloop
   endfacet
   facet normal 0.397886 0.265859 0.87807
     outer loop
-      vertex 28.742946 11.905718 19.662939
+      vertex 21.998898 21.998898 19.662939
       vertex 21.7544 21.7544 19.847759
       vertex 28.423493 11.773396 19.847759
     endloop
@@ -1487,12 +1613,12 @@ solid danica
     outer loop
       vertex 21.998898 21.998898 19.662939
       vertex 11.905718 28.742946 19.662939
-      vertex 11.773396 28.423493 19.847759
+      vertex 21.7544 21.7544 19.847759
     endloop
   endfacet
   facet normal 0.265859 0.397886 0.87807
     outer loop
-      vertex 21.998898 21.998898 19.662939
+      vertex 11.905718 28.742946 19.662939
       vertex 11.773396 28.423493 19.847759
       vertex 21.7544 21.7544 19.847759
     endloop
@@ -1501,12 +1627,12 @@ solid danica
     outer loop
       vertex 11.905718 28.742946 19.662939
       vertex 0 31.11114 19.662939
-      vertex 0 30.765367 19.847759
+      vertex 11.773396 28.423493 19.847759
     endloop
   endfacet
   facet normal 0.093357 0.469338 0.87807
     outer loop
-      vertex 11.905718 28.742946 19.662939
+      vertex 0 31.11114 19.662939
       vertex 0 30.765367 19.847759
       vertex 11.773396 28.423493 19.847759
     endloop
@@ -1515,12 +1641,12 @@ solid danica
     outer loop
       vertex 0 31.11114 19.662939
       vertex -11.905718 28.742946 19.662939
-      vertex -11.773396 28.423493 19.847759
+      vertex 0 30.765367 19.847759
     endloop
   endfacet
   facet normal -0.093357 0.469338 0.87807
     outer loop
-      vertex 0 31.11114 19.662939
+      vertex -11.905718 28.742946 19.662939
       vertex -11.773396 28.423493 19.847759
       vertex 0 30.765367 19.847759
     endloop
@@ -1529,12 +1655,12 @@ solid danica
     outer loop
       vertex -11.905718 28.742946 19.662939
       vertex -21.998898 21.998898 19.662939
-      vertex -21.7544 21.7544 19.847759
+      vertex -11.773396 28.423493 19.847759
     endloop
   endfacet
   facet normal -0.265859 0.397886 0.87807
     outer loop
-      vertex -11.905718 28.742946 19.662939
+      vertex -21.998898 21.998898 19.662939
       vertex -21.7544 21.7544 19.847759
       vertex -11.773396 28.423493 19.847759
     endloop
@@ -1543,12 +1669,12 @@ solid danica
     outer loop
       vertex -21.998898 21.998898 19.662939
       vertex -28.742946 11.905718 19.662939
-      vertex -28.423493 11.773396 19.847759
+      vertex -21.7544 21.7544 19.847759
     endloop
   endfacet
   facet normal -0.397886 0.265859 0.87807
     outer loop
-      vertex -21.998898 21.998898 19.662939
+      vertex -28.742946 11.905718 19.662939
       vertex -28.423493 11.773396 19.847759
       vertex -21.7544 21.7544 19.847759
     endloop
@@ -1556,41 +1682,41 @@ solid danica
   facet normal -0.469338 0.093357 0.87807
     outer loop
       vertex -28.742946 11.905718 19.662939
-      vertex -31.11114 0 19.662939
-      vertex -30.765367 0 19.847759
+      vertex -28.577331 11 19.847759
+      vertex -28.423493 11.773396 19.847759
     endloop
   endfacet
   facet normal -0.469338 0.093357 0.87807
     outer loop
       vertex -28.742946 11.905718 19.662939
-      vertex -30.765367 0 19.847759
-      vertex -28.423493 11.773396 19.847759
+      vertex -28.923104 11 19.662939
+      vertex -28.577331 11 19.847759
     endloop
   endfacet
   facet normal -0.469338 -0.093357 0.87807
     outer loop
-      vertex -31.11114 0 19.662939
+      vertex -28.923104 -11 19.662939
+      vertex -28.742946 -11.905718 19.662939
+      vertex -28.577331 -11 19.847759
+    endloop
+  endfacet
+  facet normal -0.469338 -0.093357 0.87807
+    outer loop
       vertex -28.742946 -11.905718 19.662939
       vertex -28.423493 -11.773396 19.847759
-    endloop
-  endfacet
-  facet normal -0.469338 -0.093357 0.87807
-    outer loop
-      vertex -31.11114 0 19.662939
-      vertex -28.423493 -11.773396 19.847759
-      vertex -30.765367 0 19.847759
+      vertex -28.577331 -11 19.847759
     endloop
   endfacet
   facet normal -0.397886 -0.265859 0.87807
     outer loop
       vertex -28.742946 -11.905718 19.662939
       vertex -21.998898 -21.998898 19.662939
-      vertex -21.7544 -21.7544 19.847759
+      vertex -28.423493 -11.773396 19.847759
     endloop
   endfacet
   facet normal -0.397886 -0.265859 0.87807
     outer loop
-      vertex -28.742946 -11.905718 19.662939
+      vertex -21.998898 -21.998898 19.662939
       vertex -21.7544 -21.7544 19.847759
       vertex -28.423493 -11.773396 19.847759
     endloop
@@ -1599,12 +1725,12 @@ solid danica
     outer loop
       vertex -21.998898 -21.998898 19.662939
       vertex -11.905718 -28.742946 19.662939
-      vertex -11.773396 -28.423493 19.847759
+      vertex -21.7544 -21.7544 19.847759
     endloop
   endfacet
   facet normal -0.265859 -0.397886 0.87807
     outer loop
-      vertex -21.998898 -21.998898 19.662939
+      vertex -11.905718 -28.742946 19.662939
       vertex -11.773396 -28.423493 19.847759
       vertex -21.7544 -21.7544 19.847759
     endloop
@@ -1613,12 +1739,12 @@ solid danica
     outer loop
       vertex -11.905718 -28.742946 19.662939
       vertex 0 -31.11114 19.662939
-      vertex 0 -30.765367 19.847759
+      vertex -11.773396 -28.423493 19.847759
     endloop
   endfacet
   facet normal -0.093357 -0.469338 0.87807
     outer loop
-      vertex -11.905718 -28.742946 19.662939
+      vertex 0 -31.11114 19.662939
       vertex 0 -30.765367 19.847759
       vertex -11.773396 -28.423493 19.847759
     endloop
@@ -1627,12 +1753,12 @@ solid danica
     outer loop
       vertex 0 -31.11114 19.662939
       vertex 11.905718 -28.742946 19.662939
-      vertex 11.773396 -28.423493 19.847759
+      vertex 0 -30.765367 19.847759
     endloop
   endfacet
   facet normal 0.093357 -0.469338 0.87807
     outer loop
-      vertex 0 -31.11114 19.662939
+      vertex 11.905718 -28.742946 19.662939
       vertex 11.773396 -28.423493 19.847759
       vertex 0 -30.765367 19.847759
     endloop
@@ -1641,12 +1767,12 @@ solid danica
     outer loop
       vertex 11.905718 -28.742946 19.662939
       vertex 21.998898 -21.998898 19.662939
-      vertex 21.7544 -21.7544 19.847759
+      vertex 11.773396 -28.423493 19.847759
     endloop
   endfacet
   facet normal 0.265859 -0.397886 0.87807
     outer loop
-      vertex 11.905718 -28.742946 19.662939
+      vertex 21.998898 -21.998898 19.662939
       vertex 21.7544 -21.7544 19.847759
       vertex 11.773396 -28.423493 19.847759
     endloop
@@ -1655,12 +1781,12 @@ solid danica
     outer loop
       vertex 21.998898 -21.998898 19.662939
       vertex 28.742946 -11.905718 19.662939
-      vertex 28.423493 -11.773396 19.847759
+      vertex 21.7544 -21.7544 19.847759
     endloop
   endfacet
   facet normal 0.397886 -0.265859 0.87807
     outer loop
-      vertex 21.998898 -21.998898 19.662939
+      vertex 28.742946 -11.905718 19.662939
       vertex 28.423493 -11.773396 19.847759
       vertex 21.7544 -21.7544 19.847759
     endloop
@@ -1668,41 +1794,41 @@ solid danica
   facet normal 0.469338 -0.093357 0.87807
     outer loop
       vertex 28.742946 -11.905718 19.662939
-      vertex 31.11114 0 19.662939
-      vertex 30.765367 0 19.847759
+      vertex 28.577331 -11 19.847759
+      vertex 28.423493 -11.773396 19.847759
     endloop
   endfacet
   facet normal 0.469338 -0.093357 0.87807
     outer loop
       vertex 28.742946 -11.905718 19.662939
-      vertex 30.765367 0 19.847759
-      vertex 28.423493 -11.773396 19.847759
+      vertex 28.923104 -11 19.662939
+      vertex 28.577331 -11 19.847759
     endloop
   endfacet
   facet normal 0.289802 0.057645 0.955349
     outer loop
-      vertex 30.765367 0 19.847759
+      vertex 28.577331 11 19.847759
+      vertex 28.423493 11.773396 19.847759
+      vertex 28.202145 11 19.961571
+    endloop
+  endfacet
+  facet normal 0.289802 0.057645 0.955349
+    outer loop
       vertex 28.423493 11.773396 19.847759
       vertex 28.076866 11.629819 19.961571
-    endloop
-  endfacet
-  facet normal 0.289802 0.057645 0.955349
-    outer loop
-      vertex 30.765367 0 19.847759
-      vertex 28.076866 11.629819 19.961571
-      vertex 30.390181 0 19.961571
+      vertex 28.202145 11 19.961571
     endloop
   endfacet
   facet normal 0.245682 0.16416 0.955349
     outer loop
       vertex 28.423493 11.773396 19.847759
       vertex 21.7544 21.7544 19.847759
-      vertex 21.489103 21.489103 19.961571
+      vertex 28.076866 11.629819 19.961571
     endloop
   endfacet
   facet normal 0.245682 0.16416 0.955349
     outer loop
-      vertex 28.423493 11.773396 19.847759
+      vertex 21.7544 21.7544 19.847759
       vertex 21.489103 21.489103 19.961571
       vertex 28.076866 11.629819 19.961571
     endloop
@@ -1711,12 +1837,12 @@ solid danica
     outer loop
       vertex 21.7544 21.7544 19.847759
       vertex 11.773396 28.423493 19.847759
-      vertex 11.629819 28.076866 19.961571
+      vertex 21.489103 21.489103 19.961571
     endloop
   endfacet
   facet normal 0.16416 0.245682 0.955349
     outer loop
-      vertex 21.7544 21.7544 19.847759
+      vertex 11.773396 28.423493 19.847759
       vertex 11.629819 28.076866 19.961571
       vertex 21.489103 21.489103 19.961571
     endloop
@@ -1725,12 +1851,12 @@ solid danica
     outer loop
       vertex 11.773396 28.423493 19.847759
       vertex 0 30.765367 19.847759
-      vertex 0 30.390181 19.961571
+      vertex 11.629819 28.076866 19.961571
     endloop
   endfacet
   facet normal 0.057645 0.289802 0.955349
     outer loop
-      vertex 11.773396 28.423493 19.847759
+      vertex 0 30.765367 19.847759
       vertex 0 30.390181 19.961571
       vertex 11.629819 28.076866 19.961571
     endloop
@@ -1739,12 +1865,12 @@ solid danica
     outer loop
       vertex 0 30.765367 19.847759
       vertex -11.773396 28.423493 19.847759
-      vertex -11.629819 28.076866 19.961571
+      vertex 0 30.390181 19.961571
     endloop
   endfacet
   facet normal -0.057645 0.289802 0.955349
     outer loop
-      vertex 0 30.765367 19.847759
+      vertex -11.773396 28.423493 19.847759
       vertex -11.629819 28.076866 19.961571
       vertex 0 30.390181 19.961571
     endloop
@@ -1753,12 +1879,12 @@ solid danica
     outer loop
       vertex -11.773396 28.423493 19.847759
       vertex -21.7544 21.7544 19.847759
-      vertex -21.489103 21.489103 19.961571
+      vertex -11.629819 28.076866 19.961571
     endloop
   endfacet
   facet normal -0.16416 0.245682 0.955349
     outer loop
-      vertex -11.773396 28.423493 19.847759
+      vertex -21.7544 21.7544 19.847759
       vertex -21.489103 21.489103 19.961571
       vertex -11.629819 28.076866 19.961571
     endloop
@@ -1767,12 +1893,12 @@ solid danica
     outer loop
       vertex -21.7544 21.7544 19.847759
       vertex -28.423493 11.773396 19.847759
-      vertex -28.076866 11.629819 19.961571
+      vertex -21.489103 21.489103 19.961571
     endloop
   endfacet
   facet normal -0.245682 0.16416 0.955349
     outer loop
-      vertex -21.7544 21.7544 19.847759
+      vertex -28.423493 11.773396 19.847759
       vertex -28.076866 11.629819 19.961571
       vertex -21.489103 21.489103 19.961571
     endloop
@@ -1780,41 +1906,41 @@ solid danica
   facet normal -0.289802 0.057645 0.955349
     outer loop
       vertex -28.423493 11.773396 19.847759
-      vertex -30.765367 0 19.847759
-      vertex -30.390181 0 19.961571
+      vertex -28.202145 11 19.961571
+      vertex -28.076866 11.629819 19.961571
     endloop
   endfacet
   facet normal -0.289802 0.057645 0.955349
     outer loop
       vertex -28.423493 11.773396 19.847759
-      vertex -30.390181 0 19.961571
-      vertex -28.076866 11.629819 19.961571
+      vertex -28.577331 11 19.847759
+      vertex -28.202145 11 19.961571
     endloop
   endfacet
   facet normal -0.289802 -0.057645 0.955349
     outer loop
-      vertex -30.765367 0 19.847759
+      vertex -28.577331 -11 19.847759
+      vertex -28.423493 -11.773396 19.847759
+      vertex -28.202145 -11 19.961571
+    endloop
+  endfacet
+  facet normal -0.289802 -0.057645 0.955349
+    outer loop
       vertex -28.423493 -11.773396 19.847759
       vertex -28.076866 -11.629819 19.961571
-    endloop
-  endfacet
-  facet normal -0.289802 -0.057645 0.955349
-    outer loop
-      vertex -30.765367 0 19.847759
-      vertex -28.076866 -11.629819 19.961571
-      vertex -30.390181 0 19.961571
+      vertex -28.202145 -11 19.961571
     endloop
   endfacet
   facet normal -0.245682 -0.16416 0.955349
     outer loop
       vertex -28.423493 -11.773396 19.847759
       vertex -21.7544 -21.7544 19.847759
-      vertex -21.489103 -21.489103 19.961571
+      vertex -28.076866 -11.629819 19.961571
     endloop
   endfacet
   facet normal -0.245682 -0.16416 0.955349
     outer loop
-      vertex -28.423493 -11.773396 19.847759
+      vertex -21.7544 -21.7544 19.847759
       vertex -21.489103 -21.489103 19.961571
       vertex -28.076866 -11.629819 19.961571
     endloop
@@ -1823,12 +1949,12 @@ solid danica
     outer loop
       vertex -21.7544 -21.7544 19.847759
       vertex -11.773396 -28.423493 19.847759
-      vertex -11.629819 -28.076866 19.961571
+      vertex -21.489103 -21.489103 19.961571
     endloop
   endfacet
   facet normal -0.16416 -0.245682 0.955349
     outer loop
-      vertex -21.7544 -21.7544 19.847759
+      vertex -11.773396 -28.423493 19.847759
       vertex -11.629819 -28.076866 19.961571
       vertex -21.489103 -21.489103 19.961571
     endloop
@@ -1837,12 +1963,12 @@ solid danica
     outer loop
       vertex -11.773396 -28.423493 19.847759
       vertex 0 -30.765367 19.847759
-      vertex 0 -30.390181 19.961571
+      vertex -11.629819 -28.076866 19.961571
     endloop
   endfacet
   facet normal -0.057645 -0.289802 0.955349
     outer loop
-      vertex -11.773396 -28.423493 19.847759
+      vertex 0 -30.765367 19.847759
       vertex 0 -30.390181 19.961571
       vertex -11.629819 -28.076866 19.961571
     endloop
@@ -1851,12 +1977,12 @@ solid danica
     outer loop
       vertex 0 -30.765367 19.847759
       vertex 11.773396 -28.423493 19.847759
-      vertex 11.629819 -28.076866 19.961571
+      vertex 0 -30.390181 19.961571
     endloop
   endfacet
   facet normal 0.057645 -0.289802 0.955349
     outer loop
-      vertex 0 -30.765367 19.847759
+      vertex 11.773396 -28.423493 19.847759
       vertex 11.629819 -28.076866 19.961571
       vertex 0 -30.390181 19.961571
     endloop
@@ -1865,12 +1991,12 @@ solid danica
     outer loop
       vertex 11.773396 -28.423493 19.847759
       vertex 21.7544 -21.7544 19.847759
-      vertex 21.489103 -21.489103 19.961571
+      vertex 11.629819 -28.076866 19.961571
     endloop
   endfacet
   facet normal 0.16416 -0.245682 0.955349
     outer loop
-      vertex 11.773396 -28.423493 19.847759
+      vertex 21.7544 -21.7544 19.847759
       vertex 21.489103 -21.489103 19.961571
       vertex 11.629819 -28.076866 19.961571
     endloop
@@ -1879,12 +2005,12 @@ solid danica
     outer loop
       vertex 21.7544 -21.7544 19.847759
       vertex 28.423493 -11.773396 19.847759
-      vertex 28.076866 -11.629819 19.961571
+      vertex 21.489103 -21.489103 19.961571
     endloop
   endfacet
   facet normal 0.245682 -0.16416 0.955349
     outer loop
-      vertex 21.7544 -21.7544 19.847759
+      vertex 28.423493 -11.773396 19.847759
       vertex 28.076866 -11.629819 19.961571
       vertex 21.489103 -21.489103 19.961571
     endloop
@@ -1892,41 +2018,41 @@ solid danica
   facet normal 0.289802 -0.057645 0.955349
     outer loop
       vertex 28.423493 -11.773396 19.847759
-      vertex 30.765367 0 19.847759
-      vertex 30.390181 0 19.961571
+      vertex 28.202145 -11 19.961571
+      vertex 28.076866 -11.629819 19.961571
     endloop
   endfacet
   facet normal 0.289802 -0.057645 0.955349
     outer loop
       vertex 28.423493 -11.773396 19.847759
-      vertex 30.390181 0 19.961571
-      vertex 28.076866 -11.629819 19.961571
+      vertex 28.577331 -11 19.847759
+      vertex 28.202145 -11 19.961571
     endloop
   endfacet
   facet normal 0.097999 0.019493 0.994996
     outer loop
-      vertex 30.390181 0 19.961571
+      vertex 28.202145 11 19.961571
+      vertex 28.076866 11.629819 19.961571
+      vertex 27.811964 11 20
+    endloop
+  endfacet
+  facet normal 0.097999 0.019493 0.994996
+    outer loop
       vertex 28.076866 11.629819 19.961571
       vertex 27.716386 11.480503 20
-    endloop
-  endfacet
-  facet normal 0.097999 0.019493 0.994996
-    outer loop
-      vertex 30.390181 0 19.961571
-      vertex 27.716386 11.480503 20
-      vertex 30 0 20
+      vertex 27.811964 11 20
     endloop
   endfacet
   facet normal 0.083079 0.055512 0.994996
     outer loop
       vertex 28.076866 11.629819 19.961571
       vertex 21.489103 21.489103 19.961571
-      vertex 21.213203 21.213203 20
+      vertex 27.716386 11.480503 20
     endloop
   endfacet
   facet normal 0.083079 0.055512 0.994996
     outer loop
-      vertex 28.076866 11.629819 19.961571
+      vertex 21.489103 21.489103 19.961571
       vertex 21.213203 21.213203 20
       vertex 27.716386 11.480503 20
     endloop
@@ -1935,12 +2061,12 @@ solid danica
     outer loop
       vertex 21.489103 21.489103 19.961571
       vertex 11.629819 28.076866 19.961571
-      vertex 11.480503 27.716386 20
+      vertex 21.213203 21.213203 20
     endloop
   endfacet
   facet normal 0.055512 0.083079 0.994996
     outer loop
-      vertex 21.489103 21.489103 19.961571
+      vertex 11.629819 28.076866 19.961571
       vertex 11.480503 27.716386 20
       vertex 21.213203 21.213203 20
     endloop
@@ -1949,12 +2075,12 @@ solid danica
     outer loop
       vertex 11.629819 28.076866 19.961571
       vertex 0 30.390181 19.961571
-      vertex 0 30 20
+      vertex 11.480503 27.716386 20
     endloop
   endfacet
   facet normal 0.019493 0.097999 0.994996
     outer loop
-      vertex 11.629819 28.076866 19.961571
+      vertex 0 30.390181 19.961571
       vertex 0 30 20
       vertex 11.480503 27.716386 20
     endloop
@@ -1963,12 +2089,12 @@ solid danica
     outer loop
       vertex 0 30.390181 19.961571
       vertex -11.629819 28.076866 19.961571
-      vertex -11.480503 27.716386 20
+      vertex 0 30 20
     endloop
   endfacet
   facet normal -0.019493 0.097999 0.994996
     outer loop
-      vertex 0 30.390181 19.961571
+      vertex -11.629819 28.076866 19.961571
       vertex -11.480503 27.716386 20
       vertex 0 30 20
     endloop
@@ -1977,12 +2103,12 @@ solid danica
     outer loop
       vertex -11.629819 28.076866 19.961571
       vertex -21.489103 21.489103 19.961571
-      vertex -21.213203 21.213203 20
+      vertex -11.480503 27.716386 20
     endloop
   endfacet
   facet normal -0.055512 0.083079 0.994996
     outer loop
-      vertex -11.629819 28.076866 19.961571
+      vertex -21.489103 21.489103 19.961571
       vertex -21.213203 21.213203 20
       vertex -11.480503 27.716386 20
     endloop
@@ -1991,12 +2117,12 @@ solid danica
     outer loop
       vertex -21.489103 21.489103 19.961571
       vertex -28.076866 11.629819 19.961571
-      vertex -27.716386 11.480503 20
+      vertex -21.213203 21.213203 20
     endloop
   endfacet
   facet normal -0.083079 0.055512 0.994996
     outer loop
-      vertex -21.489103 21.489103 19.961571
+      vertex -28.076866 11.629819 19.961571
       vertex -27.716386 11.480503 20
       vertex -21.213203 21.213203 20
     endloop
@@ -2004,41 +2130,41 @@ solid danica
   facet normal -0.097999 0.019493 0.994996
     outer loop
       vertex -28.076866 11.629819 19.961571
-      vertex -30.390181 0 19.961571
-      vertex -30 0 20
+      vertex -27.811964 11 20
+      vertex -27.716386 11.480503 20
     endloop
   endfacet
   facet normal -0.097999 0.019493 0.994996
     outer loop
       vertex -28.076866 11.629819 19.961571
-      vertex -30 0 20
-      vertex -27.716386 11.480503 20
+      vertex -28.202145 11 19.961571
+      vertex -27.811964 11 20
     endloop
   endfacet
   facet normal -0.097999 -0.019493 0.994996
     outer loop
-      vertex -30.390181 0 19.961571
+      vertex -28.202145 -11 19.961571
+      vertex -28.076866 -11.629819 19.961571
+      vertex -27.811964 -11 20
+    endloop
+  endfacet
+  facet normal -0.097999 -0.019493 0.994996
+    outer loop
       vertex -28.076866 -11.629819 19.961571
       vertex -27.716386 -11.480503 20
-    endloop
-  endfacet
-  facet normal -0.097999 -0.019493 0.994996
-    outer loop
-      vertex -30.390181 0 19.961571
-      vertex -27.716386 -11.480503 20
-      vertex -30 0 20
+      vertex -27.811964 -11 20
     endloop
   endfacet
   facet normal -0.083079 -0.055512 0.994996
     outer loop
       vertex -28.076866 -11.629819 19.961571
       vertex -21.489103 -21.489103 19.961571
-      vertex -21.213203 -21.213203 20
+      vertex -27.716386 -11.480503 20
     endloop
   endfacet
   facet normal -0.083079 -0.055512 0.994996
     outer loop
-      vertex -28.076866 -11.629819 19.961571
+      vertex -21.489103 -21.489103 19.961571
       vertex -21.213203 -21.213203 20
       vertex -27.716386 -11.480503 20
     endloop
@@ -2047,12 +2173,12 @@ solid danica
     outer loop
       vertex -21.489103 -21.489103 19.961571
       vertex -11.629819 -28.076866 19.961571
-      vertex -11.480503 -27.716386 20
+      vertex -21.213203 -21.213203 20
     endloop
   endfacet
   facet normal -0.055512 -0.083079 0.994996
     outer loop
-      vertex -21.489103 -21.489103 19.961571
+      vertex -11.629819 -28.076866 19.961571
       vertex -11.480503 -27.716386 20
       vertex -21.213203 -21.213203 20
     endloop
@@ -2061,12 +2187,12 @@ solid danica
     outer loop
       vertex -11.629819 -28.076866 19.961571
       vertex 0 -30.390181 19.961571
-      vertex 0 -30 20
+      vertex -11.480503 -27.716386 20
     endloop
   endfacet
   facet normal -0.019493 -0.097999 0.994996
     outer loop
-      vertex -11.629819 -28.076866 19.961571
+      vertex 0 -30.390181 19.961571
       vertex 0 -30 20
       vertex -11.480503 -27.716386 20
     endloop
@@ -2075,12 +2201,12 @@ solid danica
     outer loop
       vertex 0 -30.390181 19.961571
       vertex 11.629819 -28.076866 19.961571
-      vertex 11.480503 -27.716386 20
+      vertex 0 -30 20
     endloop
   endfacet
   facet normal 0.019493 -0.097999 0.994996
     outer loop
-      vertex 0 -30.390181 19.961571
+      vertex 11.629819 -28.076866 19.961571
       vertex 11.480503 -27.716386 20
       vertex 0 -30 20
     endloop
@@ -2089,12 +2215,12 @@ solid danica
     outer loop
       vertex 11.629819 -28.076866 19.961571
       vertex 21.489103 -21.489103 19.961571
-      vertex 21.213203 -21.213203 20
+      vertex 11.480503 -27.716386 20
     endloop
   endfacet
   facet normal 0.055512 -0.083079 0.994996
     outer loop
-      vertex 11.629819 -28.076866 19.961571
+      vertex 21.489103 -21.489103 19.961571
       vertex 21.213203 -21.213203 20
       vertex 11.480503 -27.716386 20
     endloop
@@ -2103,12 +2229,12 @@ solid danica
     outer loop
       vertex 21.489103 -21.489103 19.961571
       vertex 28.076866 -11.629819 19.961571
-      vertex 27.716386 -11.480503 20
+      vertex 21.213203 -21.213203 20
     endloop
   endfacet
   facet normal 0.083079 -0.055512 0.994996
     outer loop
-      vertex 21.489103 -21.489103 19.961571
+      vertex 28.076866 -11.629819 19.961571
       vertex 27.716386 -11.480503 20
       vertex 21.213203 -21.213203 20
     endloop
@@ -2116,127 +2242,393 @@ solid danica
   facet normal 0.097999 -0.019493 0.994996
     outer loop
       vertex 28.076866 -11.629819 19.961571
-      vertex 30.390181 0 19.961571
-      vertex 30 0 20
+      vertex 27.811964 -11 20
+      vertex 27.716386 -11.480503 20
     endloop
   endfacet
   facet normal 0.097999 -0.019493 0.994996
     outer loop
       vertex 28.076866 -11.629819 19.961571
-      vertex 30 0 20
-      vertex 27.716386 -11.480503 20
+      vertex 28.202145 -11 19.961571
+      vertex 27.811964 -11 20
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 0 0 20
-      vertex 30 0 20
+      vertex 0 19.202243 20
+      vertex 27.811964 11 20
       vertex 27.716386 11.480503 20
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 0 0 20
+      vertex 0 19.202243 20
       vertex 27.716386 11.480503 20
       vertex 21.213203 21.213203 20
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 0 0 20
+      vertex 0 19.202243 20
       vertex 21.213203 21.213203 20
       vertex 11.480503 27.716386 20
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 0 0 20
+      vertex 0 19.202243 20
       vertex 11.480503 27.716386 20
       vertex 0 30 20
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 0 0 20
+      vertex 0 19.202243 20
       vertex 0 30 20
       vertex -11.480503 27.716386 20
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 0 0 20
+      vertex 0 19.202243 20
       vertex -11.480503 27.716386 20
       vertex -21.213203 21.213203 20
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 0 0 20
+      vertex 0 19.202243 20
       vertex -21.213203 21.213203 20
       vertex -27.716386 11.480503 20
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 0 0 20
+      vertex 0 19.202243 20
       vertex -27.716386 11.480503 20
-      vertex -30 0 20
+      vertex -27.811964 11 20
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 0 0 20
-      vertex -30 0 20
+      vertex 0 19.202243 20
+      vertex -27.811964 11 20
+      vertex 27.811964 11 20
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 0 -19.202243 20
+      vertex -27.811964 -11 20
       vertex -27.716386 -11.480503 20
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 0 0 20
+      vertex 0 -19.202243 20
       vertex -27.716386 -11.480503 20
       vertex -21.213203 -21.213203 20
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 0 0 20
+      vertex 0 -19.202243 20
       vertex -21.213203 -21.213203 20
       vertex -11.480503 -27.716386 20
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 0 0 20
+      vertex 0 -19.202243 20
       vertex -11.480503 -27.716386 20
       vertex 0 -30 20
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 0 0 20
+      vertex 0 -19.202243 20
       vertex 0 -30 20
       vertex 11.480503 -27.716386 20
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 0 0 20
+      vertex 0 -19.202243 20
       vertex 11.480503 -27.716386 20
       vertex 21.213203 -21.213203 20
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 0 0 20
+      vertex 0 -19.202243 20
       vertex 21.213203 -21.213203 20
       vertex 27.716386 -11.480503 20
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 0 0 20
+      vertex 0 -19.202243 20
       vertex 27.716386 -11.480503 20
-      vertex 30 0 20
+      vertex 27.811964 -11 20
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 0 -19.202243 20
+      vertex 27.811964 -11 20
+      vertex -27.811964 -11 20
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 11 19.239241
+      vertex 29.811964 11 18
+      vertex 29.773535 11 18.390181
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 11 19.239241
+      vertex 29.773535 11 18.390181
+      vertex 29.659723 11 18.765367
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 11 19.239241
+      vertex 29.659723 11 18.765367
+      vertex 29.474903 11 19.11114
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 11 19.239241
+      vertex 29.474903 11 19.11114
+      vertex 29.226178 11 19.414214
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 11 19.239241
+      vertex 29.226178 11 19.414214
+      vertex 28.923104 11 19.662939
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 11 19.239241
+      vertex 28.923104 11 19.662939
+      vertex 28.577331 11 19.847759
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 11 19.239241
+      vertex 28.577331 11 19.847759
+      vertex 28.202145 11 19.961571
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 11 19.239241
+      vertex 28.202145 11 19.961571
+      vertex 27.811964 11 20
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 11 19.239241
+      vertex 27.811964 11 20
+      vertex -27.811964 11 20
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 11 19.239241
+      vertex -27.811964 11 20
+      vertex -28.202145 11 19.961571
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 11 19.239241
+      vertex -28.202145 11 19.961571
+      vertex -28.577331 11 19.847759
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 11 19.239241
+      vertex -28.577331 11 19.847759
+      vertex -28.923104 11 19.662939
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 11 19.239241
+      vertex -28.923104 11 19.662939
+      vertex -29.226178 11 19.414214
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 11 19.239241
+      vertex -29.226178 11 19.414214
+      vertex -29.474903 11 19.11114
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 11 19.239241
+      vertex -29.474903 11 19.11114
+      vertex -29.659723 11 18.765367
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 11 19.239241
+      vertex -29.659723 11 18.765367
+      vertex -29.773535 11 18.390181
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 11 19.239241
+      vertex -29.773535 11 18.390181
+      vertex -29.811964 11 18
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 11 19.239241
+      vertex -29.811964 11 18
+      vertex 29.811964 11 18
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 -11 19.239241
+      vertex 29.773535 -11 18.390181
+      vertex 29.811964 -11 18
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 -11 19.239241
+      vertex 29.659723 -11 18.765367
+      vertex 29.773535 -11 18.390181
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 -11 19.239241
+      vertex 29.474903 -11 19.11114
+      vertex 29.659723 -11 18.765367
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 -11 19.239241
+      vertex 29.226178 -11 19.414214
+      vertex 29.474903 -11 19.11114
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 -11 19.239241
+      vertex 28.923104 -11 19.662939
+      vertex 29.226178 -11 19.414214
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 -11 19.239241
+      vertex 28.577331 -11 19.847759
+      vertex 28.923104 -11 19.662939
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 -11 19.239241
+      vertex 28.202145 -11 19.961571
+      vertex 28.577331 -11 19.847759
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 -11 19.239241
+      vertex 27.811964 -11 20
+      vertex 28.202145 -11 19.961571
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 -11 19.239241
+      vertex -27.811964 -11 20
+      vertex 27.811964 -11 20
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 -11 19.239241
+      vertex -28.202145 -11 19.961571
+      vertex -27.811964 -11 20
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 -11 19.239241
+      vertex -28.577331 -11 19.847759
+      vertex -28.202145 -11 19.961571
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 -11 19.239241
+      vertex -28.923104 -11 19.662939
+      vertex -28.577331 -11 19.847759
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 -11 19.239241
+      vertex -29.226178 -11 19.414214
+      vertex -28.923104 -11 19.662939
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 -11 19.239241
+      vertex -29.474903 -11 19.11114
+      vertex -29.226178 -11 19.414214
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 -11 19.239241
+      vertex -29.659723 -11 18.765367
+      vertex -29.474903 -11 19.11114
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 -11 19.239241
+      vertex -29.773535 -11 18.390181
+      vertex -29.659723 -11 18.765367
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 -11 19.239241
+      vertex -29.811964 -11 18
+      vertex -29.773535 -11 18.390181
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 -11 19.239241
+      vertex 29.811964 -11 18
+      vertex -29.811964 -11 18
     endloop
   endfacet
 endsolid danica
